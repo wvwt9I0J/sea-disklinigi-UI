@@ -1,0 +1,373 @@
+{
+  "brandName": "Sea Dental Clinic",
+  "tagline": "Boğaz'ın Huzuru, Diş Hekimliğinin Zirvesi",
+  "heroTitle": "Diş Kliniği Algısını Suya Bırakın",
+  "heroSubtitle": "İstanbul Boğazı'nın panoramik manzarası, Zen göletli botanik bahçesi ve milimetre altı dijital diş hekimliği teknolojisiyle Sea Dental Clinic, tedaviyi beş yıldızlı bir yenilenme deneyimine dönüştürüyor.",
+  "location": "İstanbul Boğazı, Türkiye",
+  "metrics": [
+    {
+      "id": "campus",
+      "value": "4.500 m²",
+      "title": "Biyofilik Sağlık Kampüsü",
+      "description": "Botanik bahçe, Japon akçaağaçları ve Koi göletiyle çevrili dingin mimari alan.",
+      "unit": "alan"
+    },
+    {
+      "id": "vista",
+      "value": "360°",
+      "title": "VIP Tedavi Süitleri",
+      "description": "Kesintisiz Boğaz Köprüsü ve doğa manzarasına açılan ses yalıtımlı tedavi odaları.",
+      "unit": "manzara"
+    },
+    {
+      "id": "precision",
+      "value": "75 µm",
+      "title": "3D Dijital Mühendislik",
+      "description": "CBCT destekli milimetre altı çene haritalama ve kişiye özel dijital gülüş tasarımı.",
+      "unit": "çözünürlük"
+    },
+    {
+      "id": "sterilization",
+      "value": "%99,9",
+      "title": "Çift B Sınıfı Sterilizasyon",
+      "description": "Üç aşamalı ön vakumlu hastane ötesi sterilizasyon ve barkodlu takip protokolü.",
+      "unit": "tahliye"
+    },
+    {
+      "id": "concierge",
+      "value": "0",
+      "title": "Atrium Lounge & Concierge",
+      "description": "Doğal ışıklı çift katlı karşılama alanı ve kişiye özel hasta danışmanlığı ile sıfır bekleme stresi.",
+      "unit": "bekleme stresi"
+    }
+  ],
+  "treatments": [
+    {
+      "id": "t-smile",
+      "slug": "dijital-gulus-tasarimi",
+      "title": "Dijital Gülüş Tasarımı & Estetik",
+      "summary": "Yüzünüze özel 3D simülasyon, ultra ince porselen laminalar ve doğal diş dokusunu koruyan bonding uygulamaları.",
+      "protocol": "Yüz oranlarınız, dudak dinamiğiniz, çiğneme kuvvetiniz ve doğal diş dokunuz dijital tarayıcılarla analiz edilerek size özel, biyolojik açıdan sürdürülebilir ve tamamen doğal bir gülüş tasarlanır.",
+      "duration": "2–4 Seans",
+      "image": "/media/clinic-bosphorus-consult.webp",
+      "highlights": [
+        "3D ağız içi dijital tarama ve mock-up rehberleri",
+        "Sağlıklı diş dokusunu koruyan minimal invaziv yaklaşım",
+        "Beyazlatma, kompozit bonding ve ultra ince porselen laminalar"
+      ]
+    },
+    {
+      "id": "t-implant",
+      "slug": "kilavuzlu-3d-implantoloji",
+      "title": "Kılavuzlu 3D İmplantoloji",
+      "summary": "CBCT destekli dijital cerrahi rehberlerle dikişsiz, hızlı ve öngörülebilir implant tedavisi.",
+      "protocol": "10–20 saniyelik düşük doz 3D Dental Tomografi (CBCT) ile çene kemiğinizin yoğunluğu, sinir kanallarının milimetrik konumu ve gizli kök anatomisi üç boyutlu olarak analiz edilir.",
+      "duration": "Dijital Cerrahi Plan",
+      "image": "/media/clinic-cbct-3d.webp",
+      "highlights": [
+        "75–200 µm çözünürlüklü 3D kemik ve sinir haritalama",
+        "ALARA düşük doz radyoloji prensibi",
+        "Sıfır sürpriz prensibiyle kişiye özel dijital cerrahi rehber"
+      ]
+    },
+    {
+      "id": "t-ortho",
+      "slug": "seffaf-plak-ortodonti",
+      "title": "Şeffaf Plak & Ortodonti",
+      "summary": "Konforlu, çıkarılabilir ve dijital takipli yeni nesil görünmez ortodonti çözümleri.",
+      "protocol": "Dijital çene simülasyonlarıyla her aşama önceden planlanır; estetik ve biyolojik uyumu koruyan çıkarılabilir plaklarla konforlu hizalama sağlanır.",
+      "duration": "6–18 Ay Dijital Takip",
+      "image": "/media/clinic-bosphorus-vip.webp",
+      "highlights": [
+        "Aşamalı dijital hareket önizlemesi",
+        "Konforlu çıkarılabilir şeffaf plak protokolü",
+        "Boğaz manzaralı VIP kontrol seansları"
+      ]
+    },
+    {
+      "id": "t-pedo",
+      "slug": "okyanus-temali-pedodonti",
+      "title": "Okyanus Temalı Pedodonti",
+      "summary": "Çocuk psikolojisine uygun, tavan ekranlı, korkusuz ve eğlenceli koruyucu çocuk diş hekimliği.",
+      "protocol": "Dev bir gülümseyen balina, tavan ekranında yüzen tropikal balıklar ve Anlat-Göster-Uygula (Tell-Show-Do) yaklaşımıyla çocukların koşarak geldiği okyanus temalı özel süit.",
+      "duration": "Tanışma + Koruyucu Plan",
+      "image": "/media/clinic-pedodonti-ocean.webp",
+      "highlights": [
+        "Anlat-Göster-Uygula (Tell-Show-Do) davranış yönlendirme",
+        "Tavan akvaryum ekranı ile görsel dikkat dağıtma",
+        "Ebeveynler için bahçe manzaralı dinlenme alanı"
+      ]
+    },
+    {
+      "id": "t-perio",
+      "slug": "lazer-biyofilik-periodontoloji",
+      "title": "Lazer & Biyofilik Periodontoloji",
+      "summary": "Diş eti estetiği (pembe estetik) ve hassas lazer destekli konforlu iyileşme protokolleri.",
+      "protocol": "Koi göleti ve Japon akçaağaçlarına açılan zemin kat süitlerinde, biyolojik uyumu gözeten hassas lazer destekli diş eti estetiği ve doku tedavileri uygulanır.",
+      "duration": "1–2 Seans",
+      "image": "/media/clinic-koi-suite.webp",
+      "highlights": [
+        "Pembe estetik ve diş eti simetrisi planlaması",
+        "Hassas lazer destekli hızlı iyileşme protokolü",
+        "Koi göleti ve doğal gün ışığıyla sakin tedavi ortamı"
+      ]
+    },
+    {
+      "id": "t-vip",
+      "slug": "vip-uluslararasi-saglik-turizmi",
+      "title": "VIP Uluslararası Sağlık Turizmi",
+      "summary": "Havalimanı transferi, Boğaz manzaralı konaklama koordinasyonu ve çok dilli hasta concierge hizmeti.",
+      "protocol": "İstanbul ziyaretinizin her adımında özel transfer, Boğaz hattında konaklama ve çok dilli kişisel hasta danışmanlığı ile kesintisiz klinik koordinasyonu sunulur.",
+      "duration": "Kişiye Özel Program",
+      "image": "/media/clinic-atrium-lobby.webp",
+      "highlights": [
+        "Özel VIP havalimanı transferi ve karşılama",
+        "Boğaz manzaralı seçkin konaklama koordinasyonu",
+        "Çok dilli özel hasta concierge ekibi"
+      ]
+    }
+  ],
+  "departments": [
+    {
+      "id": "dept-estetik",
+      "department": "Estetik & Dijital Gülüş Tasarımı Birimi",
+      "leadRole": "Restoratif & Protetik Diş Tedavisi Kadrosu",
+      "suiteName": "Panoramik Boğaz VIP Süitleri",
+      "description": "Üst kat panoramik Boğaz süitlerinde, herkese aynı kalıp dişler yerine yüz oranları, dudak dinamiği ve çiğneme kuvvetine uygun doğal gülüşler planlanır.",
+      "methodology": "Dijital ağız içi tarama, mock-up denemeleri ve koruyucu estetik karar kriterleri.",
+      "image": "/media/clinic-bosphorus-consult.webp",
+      "technologies": [
+        "3D Ağız İçi Tarayıcı",
+        "Dijital Mock-Up",
+        "Ultra İnce Porselen Lamina"
+      ]
+    },
+    {
+      "id": "dept-cerrahi",
+      "department": "Ağız, Diş & Çene Cerrahisi ve 3D Tanı",
+      "leadRole": "İmplantoloji & Oral Radyoloji Kadrosu",
+      "suiteName": "Dijital Tanı (CBCT) & Cerrahi Süit",
+      "description": "Klinik bünyesindeki yüksek çözünürlüklü 3D CBCT ile dış merkezlere gitmeden 10–20 saniyede kemik yoğunluğu, sinir kanalları ve kök anatomisi analiz edilir.",
+      "methodology": "ALARA düşük doz protokolü ve klinik muayene sonrası doğru tıbbi endikasyon.",
+      "image": "/media/clinic-cbct-3d.webp",
+      "technologies": [
+        "75–200 µm CBCT Tomografi",
+        "Dijital Cerrahi Rehber",
+        "Düşük Doz Pediatrik Mod"
+      ]
+    },
+    {
+      "id": "dept-pedodonti",
+      "department": "Küçük Kâşifler Pedodonti Birimi",
+      "leadRole": "Çocuk Diş Hekimliği Kadrosu",
+      "suiteName": "Okyanus & Balina Temalı Pedodonti Süiti",
+      "description": "Çocuklukta yaşanan ilk diş hekimi deneyimini ömür boyu sürecek sağlıklı bir alışkanlığa dönüştüren okyanus temalı çocuk diş hekimliği ünitesi.",
+      "methodology": "Anlat-Göster-Uygula (Tell-Show-Do), tavan akvaryum ekranı ve kademeli pozitif pekiştirme.",
+      "image": "/media/clinic-pedodonti-ocean.webp",
+      "technologies": [
+        "Tavan Akvaryum Ekranı",
+        "Tell-Show-Do Protokolü",
+        "Koruyucu Pedodonti"
+      ]
+    },
+    {
+      "id": "dept-perio",
+      "department": "Biyofilik Periodontoloji & Sterilizasyon",
+      "leadRole": "Periodontoloji & Enfeksiyon Kontrol Ekibi",
+      "suiteName": "Koi Bahçe Süitleri & Çift B Sınıfı Sterilizasyon Üssü",
+      "description": "İzole sterilizasyon merkezinde her enstrüman tek tek barkodlanıp paketlenir, üç aşamalı ön vakumlu çift Class-B otoklavlardan geçirilir ve yalnızca hastanın yanında açılır.",
+      "methodology": "Mekanik, kimyasal ve biyolojik indikatörlü tam izlenebilir hastane ötesi hijyen.",
+      "image": "/media/clinic-sterilization.webp",
+      "technologies": [
+        "Çift Class-B Otoklav",
+        "Barkodlu Steril Takip",
+        "Lazer Periodontoloji"
+      ]
+    }
+  ],
+  "citations": [
+    {
+      "id": 1,
+      "author": "ArchVision · İpek Baycan · HC International Clinic · DEEX.in",
+      "topic": "Mimari Anksiyeteyi Nasıl Azaltır?",
+      "quote": "Yetişkinlerin %15 ila %50'sinde görülen diş hekimi kaygısı bilinçli klinik tasarımıyla belirgin biçimde azaltılabiliyor; kavisli resepsiyon bankoları ve doğal gün ışığı bekleme algısını kısaltırken kan basıncını düşürüyor.",
+      "source": "Center for Health Design & Sağlık Mimarisi Literatürü",
+      "url": "https://hcintclinic.com/hasta-odakli-mimari-saglikta-ne-saglar/"
+    },
+    {
+      "id": 2,
+      "author": "Uzm. Dt. Tansu Erakman & Dt. Ezgi Aydın",
+      "topic": "Dijital Gülüş Tasarımında Klinik Bilgi ve Koruyuculuk",
+      "quote": "Dijital gülüş tasarımı yalnızca ekranda estetik dizilim değil; estetik, fonksiyon ve biyolojik uyumun birlikte planlanmasıdır. Mock-up rehberleri sağlıklı diş dokusunu korumayı hedefler; uygun vakalarda koruyucu seçenekler önceliklendirilir.",
+      "source": "DoktorTakvimi & Gülüş Planlaması Karar Kriterleri",
+      "url": "https://www.dtezgiaydin.com.tr/gulus-planlamasi/"
+    },
+    {
+      "id": 3,
+      "author": "Prof. Dr. Serhat Yalçın · Eyrice ADSM · Avrupadent",
+      "topic": "3D Tomografi (CBCT), Düşük Doz ve ALARA Prensibi",
+      "quote": "Dijital panoramik röntgenler radyasyon dozunu %70–80 azaltırken, CBCT 75–200 µm çözünürlükle komplikasyon riskini düşürür. Üç boyutlu görüntüleme her hastada rutin değil, klinik muayene sonrası gerçek tıbbi ihtiyaçta uygulanmalıdır.",
+      "source": "Dentram · Avrupadent · Eyrice ADSM",
+      "url": "https://www.dentram.com/blog/genel/3d-dental-tomografi-her-hastaya-gerekli-mi/"
+    },
+    {
+      "id": 4,
+      "author": "Prof. Dr. Güven Külekçi (DAS Derneği)",
+      "topic": "B Tipi (Class-B) Otoklav Sterilizasyon Standardı",
+      "quote": "İçi boş el aletleri ve cerrahi setler dahil her çeşit yükü her noktasında steril edebilen en üst standart B tipi otoklavlardır. En az üç kez parçalı ön vakumla yükte kalabilecek havayı %0,1'in altına indirir.",
+      "source": "Dezenfeksiyon Antisepsi Sterilizasyon Derneği",
+      "url": "https://das.org.tr/kitaplar/kitap2007/yazi/guven.kulekci-das-2007-yazi.pdf"
+    },
+    {
+      "id": 5,
+      "author": "Dr. Gökşen İkikarakayalı · Pedodonti Merkezi",
+      "topic": "Korkusuz Çocuk Tedavisi Protokolü",
+      "quote": "Çocuklarda diş hekimi kaygısını aşmada Anlat-Göster-Uygula (Tell-Show-Do), görsel dikkat dağıtma ve ilk ziyaretin tanışma seansı olarak planlanması belirleyicidir; amaç çocuğun 'ben bunu başardım' özgüveniyle ayrılmasıdır.",
+      "source": "Pedodonti Davranış Yönlendirme Literatürü",
+      "url": "https://goksenikikarakayali.com/dis-hekimi-korkusu-olan-cocuklarda-tedavi/"
+    }
+  ],
+  "portfolio": [
+    {
+      "id": "p-exterior",
+      "category": "Biyofilik Mimari",
+      "title": "Botanik Giriş Yürüyüş Yolu & Koi Göleti",
+      "location": "İstanbul Boğazı Kampüsü",
+      "description": "Japon akçaağaçları, huş ağaçları ve su sesinin dinginliğiyle başlayan 4.500 m² sağlık kampüsü girişi.",
+      "image": "/media/clinic-exterior-walkway.webp",
+      "aspect": "wide",
+      "metric": "4.500 m²"
+    },
+    {
+      "id": "p-aerial",
+      "category": "Biyofilik Mimari",
+      "title": "Boğaz Hattı Kuş Bakışı Yerleşim",
+      "location": "Boğaz Panoraması",
+      "description": "Organik kavisli cam cephelerin Boğaz silueti ve su bahçesiyle kurduğu mimari bütünlük.",
+      "image": "/media/clinic-aerial-bosphorus.webp",
+      "aspect": "wide",
+      "metric": "360°"
+    },
+    {
+      "id": "p-atrium",
+      "category": "Biyofilik Mimari",
+      "title": "Çift Katlı Cam Atrium & Kavisli Banko",
+      "location": "Atrium Lounge",
+      "description": "Keskin köşelerden arındırılmış kavisli resepsiyon bankosu ve gün ışığıyla yıkanan bekleme alanı.",
+      "image": "/media/clinic-atrium-lobby.webp",
+      "aspect": "tall",
+      "metric": "0 Stres"
+    },
+    {
+      "id": "p-bosphorus-vip",
+      "category": "Boğaz VIP Süit",
+      "title": "Panoramik Boğaz Köprüsü Üst Kat Süiti",
+      "location": "Üst Kat VIP",
+      "description": "Tedavi boyunca karşınızda yalnızca masmavi deniz ve köprü siluetinin bulunduğu ses yalıtımlı VIP süit.",
+      "image": "/media/clinic-bosphorus-vip.webp",
+      "aspect": "wide",
+      "metric": "VIP Süit"
+    },
+    {
+      "id": "p-koi-suite",
+      "category": "Biyofilik Mimari",
+      "title": "Su Bahçesine Açılan Zemin Kat Süiti",
+      "location": "Koi Bahçesi",
+      "description": "Taş köprülü Koi göleti ve akçaağaçlara açılan tam boy cam cepheli zemin kat tedavi odası.",
+      "image": "/media/clinic-koi-suite.webp",
+      "aspect": "square",
+      "metric": "Doğal Işık"
+    },
+    {
+      "id": "p-cbct",
+      "category": "3D CBCT & Dijital",
+      "title": "15 Saniyede Milimetre Altı 3D CBCT Merkezi",
+      "location": "Dijital Tanı Ünitesi",
+      "description": "Cam bölmeli dijital radyoloji kontrol masası ve 75–200 µm çözünürlüklü 3D dental tomografi ünitesi.",
+      "image": "/media/clinic-cbct-3d.webp",
+      "aspect": "wide",
+      "metric": "75 µm"
+    },
+    {
+      "id": "p-sterile",
+      "category": "Sterilizasyon",
+      "title": "İzole Çift Class-B Otoklav Sterilizasyon Üssü",
+      "location": "Hijyen Merkezi",
+      "description": "Barkodlu poşet mühürleme, çift ön vakumlu B sınıfı otoklav ve kişiye özel steril set vitrini.",
+      "image": "/media/clinic-sterilization.webp",
+      "aspect": "wide",
+      "metric": "%99,9 Vakum"
+    },
+    {
+      "id": "p-pedo",
+      "category": "Okyanus Pedodonti",
+      "title": "Küçük Kâşifler Okyanus & Balina Süiti",
+      "location": "Pedodonti Dünyası",
+      "description": "Dev gülümseyen balina duvar resmi, tavan akvaryum ekranı ve bahçe manzaralı ebeveyn dinlenme alanı.",
+      "image": "/media/clinic-pedodonti-ocean.webp",
+      "aspect": "wide",
+      "metric": "Tell-Show-Do"
+    },
+    {
+      "id": "p-art-marble",
+      "category": "Dental Sanat",
+      "title": "Klasik Mermer & Yaşayan Gülüş Kolajı",
+      "location": "Küratörlü Sanat Serisi",
+      "description": "Heykel estetiği ile doğal insan gülüşünün keskin kadraj kırılımı içinde bir araya geldiği editoryal etüt.",
+      "image": "/media/art-marble-smile.webp",
+      "aspect": "tall",
+      "metric": "Editoryal"
+    },
+    {
+      "id": "p-art-colosseum",
+      "category": "Dental Sanat",
+      "title": "Anıtsal Diş Mimarisi Etüdü",
+      "location": "Küratörlü Sanat Serisi",
+      "description": "Anatomik molar formunun anıtsal yapı mühendisliğiyle birleştiği koyu galeri çalışması.",
+      "image": "/media/art-colosseum-molar.webp",
+      "aspect": "tall",
+      "metric": "Mimari Form"
+    }
+  ],
+  "faqs": [
+    {
+      "id": "faq-cbct",
+      "question": "İlk randevuda mutlaka 3D tomografi çekiliyor mu?",
+      "answer": "Hayır. Öncelikle detaylı klinik muayene yapılır; 3D tomografi yalnızca hekiminizin tıbbi olarak gerekli gördüğü vakalarda, ALARA düşük doz protokolüyle çekilir."
+    },
+    {
+      "id": "faq-anxiety",
+      "question": "Diş hekimi korkum var, nasıl bir süreç izliyorsunuz?",
+      "answer": "Bahçe ve Boğaz manzaralı odalarımız, ses yalıtımlı mimarimiz ve adım adım bilgilendirme yaklaşımımızla tedaviyi tamamen sizin hızınızda planlıyoruz."
+    },
+    {
+      "id": "faq-mockup",
+      "question": "Gülüş tasarımında sonucu önceden görebilir miyim?",
+      "answer": "Evet, dijital simülasyon ve mock-up denemeleriyle planlanan değişimi tedaviye başlamadan önce hekiminizle birlikte değerlendirebilirsiniz."
+    },
+    {
+      "id": "faq-sterile",
+      "question": "Sterilizasyon süreçleriniz nasıl takip ediliyor?",
+      "answer": "İzole sterilizasyon üssümüzde her enstrüman tek tek barkodlanıp paketlenir, üç aşamalı ön vakumlu çift B Sınıfı (Class-B) otoklavlardan geçirilir ve yalnızca sizin yanınızda açılır."
+    },
+    {
+      "id": "faq-kids",
+      "question": "Çocuklar için ilk ziyaret nasıl ilerliyor?",
+      "answer": "Okyanus temalı Pedodonti Süitimizde ilk randevular tanışma seansı olarak planlanır; Anlat-Göster-Uygula (Tell-Show-Do) yaklaşımı ve tavan akvaryum ekranıyla korkusuz bir deneyim sunulur."
+    }
+  ],
+  "founder": {
+    "name": "Mustafa Deniz Güçlü",
+    "role": "Kurucu & CEO — Sea Dental Clinic",
+    "statement": "Bir diş kliniğine girdiğinizde soğuk duvarlarla değil; gün ışığı, su sesi ve güven veren bir mimari sakinlikle karşılaşmalısınız.",
+    "philosophy": "Sea Dental Clinic'i tasarlarken hedefimiz, geleneksel kliniklerin kaygı üreten sert koridorlarını tamamen geride bırakmaktı. Boğaz'ın huzurunu, biyofilik mimariyi ve 75 mikron hassasiyetindeki dijital diş hekimliğini tek çatı altında buluşturarak tedaviyi beş yıldızlı bir yenilenme deneyimine dönüştürüyoruz.",
+    "portraits": [
+      "/media/ceo-mustafa-navy.webp",
+      "/media/ceo-mustafa-olive.webp"
+    ],
+    "cutouts": [
+      "/media/ceo-mustafa-navy-cutout.png",
+      "/media/ceo-mustafa-olive-cutout.png"
+    ]
+  }
+}

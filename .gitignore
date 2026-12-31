@@ -1,0 +1,21 @@
+# Dependencies & build outputs
+node_modules/
+frontend-next/node_modules/
+frontend-next/.next/
+frontend-next/out/
+backend-go/*.exe
+backend-go/data/appointments.json
+.vercel/
+.env
+.env*.local
+*.log
+.DS_Store
+Thumbs.db
+
+# Raw reference / unoptimized source archives (optimized web assets live in frontend-next/public/)
+ana(foto-video)/
+müdür-ceo mustafa deniz güçlü/
+pintterest fotolar/
+örnek istediğim UI/
+SeaDentalClinicWebSitesiIcerigi.pdf
+sea_klinik(ÖrnekUI).pdf
